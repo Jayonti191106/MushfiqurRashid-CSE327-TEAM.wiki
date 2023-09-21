@@ -1,0 +1,16 @@
+Meeting Minutes-3
+Date/Location: 21 September-2023,google meet
+Attendence: Sajan Kumer sarker, Jayonti sarker
+Start time: 9:11pm
+End time: 10:45pm
+Decisions: We decide to create draft user interfaces (UI) for all the features of the project and decided also Architectural Design Pattern.
+Actions:
+Decide to draft Ul design.
+Discussed about  Architectural Design Pattern
+
+action:                            Allocate member’s:                  deadline:
+Ul  design draft                        JS,SKS                          24/9/23       
+Architectural Design Pattern           SB,MRM,JS,SKS
+
+
+
